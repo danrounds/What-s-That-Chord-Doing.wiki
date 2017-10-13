@@ -4,6 +4,6 @@ Welcome to the What-s-That-Chord-Doing wiki!
 * [Main README](../blog/master/README.md)
 * [API routes](../blob/master/api/README.md)
 * Tech used:
- * [Frontend](../blog/master/docs/frontend.md)
- * [Backend](../blog/master/docs/backend.md)
- * [testing](../blog/master/docs/testing.md)
+  * [Frontend](../blog/master/docs/frontend.md)
+  * [Backend](../blog/master/docs/backend.md)
+  * [testing](../blog/master/docs/testing.md)
