@@ -7,3 +7,4 @@ Welcome to the What-s-That-Chord-Doing wiki!
   * [Frontend](../blob/master/docs/frontend.md)
   * [Backend](../blob/master/docs/backend.md)
   * [testing](../blob/master/docs/testing.md)
+* [Music logic](../blob/master/js/musicLogic/README.md)
