@@ -6,5 +6,7 @@ Welcome to the What-s-That-Chord-Doing wiki!
 * Tech used:
   * [Frontend](../blob/master/docs/frontend.md)
   * [Backend](../blob/master/docs/backend.md)
-  * [testing](../blob/master/docs/testing.md)
+  * [Testing](../blob/master/docs/testing.md)
+    * [Backend strategies](../blob/master/test-server/README.md)
+    * [Component testing strategies](../blob/master/js/components/__tests__/README.md)
 * [Music logic](../blob/master/js/musicLogic/README.md)
